@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wvplaystudio.github.io/sitemap.xml

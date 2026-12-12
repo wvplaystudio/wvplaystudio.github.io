@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wattville: City Glow Puzzle · Playbloom Games</title>
+<meta name="description" content="Wattville is a relaxing logic puzzle: turn the tiles, power the bulbs and light up a floating 3D island city. 120 levels, 12 islands, play offline.">
+<meta name="theme-color" content="#0A1026">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="Wattville: City Glow Puzzle · Playbloom Games">
+<meta property="og:description" content="Wattville is a relaxing logic puzzle: turn the tiles, power the bulbs and light up a floating 3D island city. 120 levels, 12 islands, play offline.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://wvplaystudio.github.io/games/wattville/">
+<meta property="og:url" content="https://wvplaystudio.github.io/games/wattville/">
+<meta property="og:image" content="https://wvplaystudio.github.io/img/wattville/feature.png">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../img/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<link rel="preload" href="../../fonts/Fredoka-Variable.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Playbloom Games", "slogan": "Small games that glow.", "url": "https://wvplaystudio.github.io/", "logo": "https://wvplaystudio.github.io/img/logo-512.png", "email": "playgamestudiowv@gmail.com"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="nav wrap" aria-label="Main">
+    <a class="brand" href="../../" aria-label="Playbloom Games home"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="pbh0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4DE8FF"/><stop offset="1" stop-color="#2B6CFF"/></linearGradient><linearGradient id="pbh1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6FB5"/><stop offset="1" stop-color="#B44DFF"/></linearGradient><linearGradient id="pbh2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD54A"/><stop offset="1" stop-color="#FF8A3D"/></linearGradient></defs><g style="mix-blend-mode:screen"><ellipse cx="32" cy="15.5" rx="8.6" ry="13.5" fill="url(#pbh0)" opacity=".92" transform="rotate(0 32 32)"/><ellipse cx="32" cy="15.5" rx="8.6" ry="13.5" fill="url(#pbh1)" opacity=".92" transform="rotate(72 32 32)"/><ellipse cx="32" cy="15.5" rx="8.6" ry="13.5" fill="url(#pbh2)" opacity=".92" transform="rotate(144 32 32)"/><ellipse cx="32" cy="15.5" rx="8.6" ry="13.5" fill="url(#pbh0)" opacity=".92" transform="rotate(216 32 32)"/><ellipse cx="32" cy="15.5" rx="8.6" ry="13.5" fill="url(#pbh1)" opacity=".92" transform="rotate(288 32 32)"/></g><circle cx="32" cy="32" r="11.5" fill="#0A1026" stroke="#FFD54A" stroke-width="2.5"/><path d="M29 26.5v11l9-5.5z" fill="#FFD54A"/></svg><span>Playbloom<small>Games</small></span></a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <ul class="nav-links"><li><a href="../../games/wattville/" aria-current="page">Games</a></li><li><a href="../../#studio">Studio</a></li><li><a href="../../support/">Support</a></li><li><a href="../../privacy/">Privacy</a></li></ul>
+  </nav>
+</header>
+<main id="main">
+
+<section class="hero sub">
+  <div class="sky"></div><canvas id="stars" aria-hidden="true"></canvas><div class="aurora a1"></div><div class="aurora a2"></div><div class="aurora a3"></div><div class="grid-floor"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="game-id reveal"><img src="../../img/wattville/icon-192.png" alt="Wattville app icon" width="84" height="84"><div><span class="chip"><span class="dot"></span>Coming soon to Google Play</span></div></div>
+      <h1 class="reveal" style="--d:.08s">Watt<span class="glow-text">ville</span></h1>
+      <p class="kicker reveal" style="--d:.12s">City Glow Puzzle</p>
+      <p class="lead reveal" style="--d:.16s;max-width:40ch">Relaxing logic puzzle: turn the tiles, power the bulbs and light up the city.</p>
+      <div class="cta-row reveal" style="--d:.24s"><span class="btn soon" aria-disabled="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12-7.5z"/></svg> Coming soon to Google Play</span><a class="btn ghost" href="#try">Try a board</a></div>
+      <p class="reveal" style="--d:.3s;margin-top:22px;color:var(--muted);font-weight:700">Free to play · Optional in-app purchases · Contains ads</p>
+    </div>
+    <div class="stage reveal" style="--d:.2s" aria-hidden="true">
+      <div class="orbit"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="none" stroke="#4DE8FF" stroke-width=".5" stroke-dasharray="14 7" opacity=".7"/><g style="filter:drop-shadow(0 0 2px #4DE8FF)"><circle cx="96.00" cy="50.00" r="1.6" fill="#4DE8FF"/><circle cx="87.21" cy="77.04" r="1.6" fill="#4DE8FF"/><circle cx="64.21" cy="93.75" r="1.6" fill="#4DE8FF"/><circle cx="35.79" cy="93.75" r="1.6" fill="#4DE8FF"/><circle cx="12.79" cy="77.04" r="1.6" fill="#4DE8FF"/><circle cx="4.00" cy="50.00" r="1.6" fill="#4DE8FF"/><circle cx="12.79" cy="22.96" r="1.6" fill="#4DE8FF"/><circle cx="35.79" cy="6.25" r="1.6" fill="#4DE8FF"/><circle cx="64.21" cy="6.25" r="1.6" fill="#4DE8FF"/><circle cx="87.21" cy="22.96" r="1.6" fill="#4DE8FF"/></g></svg></div>
+      <div class="phone" data-depth="14"><img src="../../img/wattville/puzzle.webp" alt="" width="600" height="1298"></div>
+      <img class="mascot" src="../../img/wattville/mascot.webp" alt="" width="512" height="512">
+      <div class="float-card fc-1" data-depth="-22"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3L2.8 9.5l6.4-.9z"/></svg></span><span>3 stars<small>12 / par 20</small></span></div>
+      <div class="float-card fc-2" data-depth="18"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 2 4 14h7l-1.5 8L19 10h-7z"/></svg></span><span>4 / 5 bulbs<small>Keep going!</small></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head center reveal"><div class="kicker">How it plays</div><h2>Three steps to a glowing city.</h2></div>
+    <div class="how">
+      <div class="card reveal"><div class="art"><div class="demo-tile"><svg viewBox="0 0 100 100"><path d="M50 50V8M50 50H92" stroke="#4DE8FF" stroke-width="13" stroke-linecap="round" fill="none" style="filter:drop-shadow(0 0 5px #4DE8FF)"/><circle cx="50" cy="50" r="10" fill="#4DE8FF"/></svg></div></div><h3>Turn the tiles</h3><p>Each tap turns a tile a quarter clockwise. Line up the wires.</p></div>
+      <div class="card reveal" style="--d:.1s"><div class="art"><img class="demo-bulb" src="../../img/wattville/mascot.webp" alt="" width="92" height="92"></div><h3>Power the bulbs</h3><p>Send the power from the source to every bulb on the board.</p></div>
+      <div class="card reveal" style="--d:.2s"><div class="art"><div class="demo-city"><i></i><i></i><i></i><i></i></div></div><h3>Light the city</h3><p>Each win lights a building on your floating 3D island.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head reveal"><div class="kicker">Features</div><h2>Small sessions. Big glow.</h2></div>
+    <div class="cards three"><div class="card reveal" style="--accent:var(--cyan);--d:0.00s"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15h18l-3 4H6z"/><path d="M8 15V9l4-3 4 3v6"/><path d="M11 15v-3h2v3"/></svg></div><h3>120 levels, 12 islands</h3><p>Start in a quiet village and work your way to the harbour and beyond. Every island adds a new idea: bridges, two colours of power, locked tiles and odd-shaped boards.</p></div><div class="card reveal" style="--accent:var(--teal);--d:0.06s"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg></div><h3>Relax at your own pace</h3><p>No timers and no lives. Undo and restart whenever you like. Stuck? A hint shows the next tile to turn.</p></div><div class="card reveal" style="--accent:var(--yellow);--d:0.12s"><div class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 2 4 14h7l-1.5 8L19 10h-7z"/></svg></div><h3>Light up your city</h3><p>Every level you win lights a building on the floating 3D map. Finish an island and watch it glow.</p></div><div class="card reveal" style="--accent:var(--orange);--d:0.18s"><div class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3L2.8 9.5l6.4-.9z"/></svg></div><h3>Stars and chests</h3><p>Finish in fewer moves for three stars. Every 50 stars opens a star chest.</p></div><div class="card reveal" style="--accent:var(--pink);--d:0.24s"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="5" rx="1.5"/><path d="M5 13v7h14v-7M12 8v12"/><path d="M12 8C9 8 7.5 4 10 4c1.6 0 2 2.5 2 4zM12 8c3 0 4.5-4 2-4-1.6 0-2 2.5-2 4z"/></svg></div><h3>A daily gift</h3><p>Come back each day for a bigger reward, with a golden chest on day seven.</p></div><div class="card reveal" style="--accent:var(--cyan);--d:0.30s"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13.5 21 4l-4.5 16-4.5-6.5z"/><path d="M12 13.5 21 4"/></svg></div><h3>Play offline</h3><p>All 120 levels play without an internet connection.</p></div></div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="row-between reveal" style="margin-bottom:30px"><div class="section-head" style="margin:0"><div class="kicker">Screenshots</div><h2 style="margin:0">Take a look around.</h2></div>
+      <div class="gallery-nav" data-gallery="shots"><button type="button" data-dir="-1" aria-label="Previous screenshots">←</button><button type="button" data-dir="1" aria-label="Next screenshots">→</button></div></div>
+    <div class="gallery reveal" id="shots" tabindex="0" aria-label="Wattville screenshots"><figure><img src="../../img/wattville/shot-1.webp" alt="Wattville screenshot: Light up the city" width="540" height="960" loading="lazy"><figcaption>Light up the city</figcaption></figure><figure><img src="../../img/wattville/shot-2.webp" alt="Wattville screenshot: Turn the tiles" width="540" height="960" loading="lazy"><figcaption>Turn the tiles</figcaption></figure><figure><img src="../../img/wattville/shot-3.webp" alt="Wattville screenshot: Watch it glow" width="540" height="960" loading="lazy"><figcaption>Watch it glow</figcaption></figure><figure><img src="../../img/wattville/shot-4.webp" alt="Wattville screenshot: Island by island" width="540" height="960" loading="lazy"><figcaption>Island by island</figcaption></figure><figure><img src="../../img/wattville/shot-5.webp" alt="Wattville screenshot: Daily rewards" width="540" height="960" loading="lazy"><figcaption>Daily rewards</figcaption></figure></div>
+  </div>
+</section>
+
+<section class="section" id="try" style="padding-top:20px">
+  <div class="wrap">
+<div class="play-zone">
+  <div class="reveal">
+    <div class="kicker">Try it right here</div>
+    <h2 style="font-size:clamp(2.1rem,4vw,3.2rem)">Power the bulb in a few taps.</h2>
+    <p class="lead" style="max-width:46ch">This is a tiny Wattville board. Tap a tile to turn it. When the power reaches Watt, he lights up, and so does a little piece of the city.</p>
+    <ol class="steps">
+      <li><span><b>Tap a tile</b> to turn it a quarter clockwise.</span></li>
+      <li><span><b>Follow the glow</b>: powered wires turn cyan.</span></li>
+      <li><span><b>Reach the bulb</b> to win the board.</span></li>
+    </ol>
+    <div class="cta-row" style="margin-top:0"><button class="btn ghost" type="button" data-puzzle-reset>↻ Shuffle again</button><a class="btn teal" href="../../games/wattville/"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 2 4 14h7l-1.5 8L19 10h-7z"/></svg> See the full game</a></div>
+  </div>
+  <div class="reveal" style="--d:.15s">
+    <div class="puzzle" data-puzzle><div class="puzzle-grid"></div></div>
+    <p class="puzzle-msg" aria-live="polite"></p>
+  </div>
+</div></div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head reveal"><div class="kicker">FAQ</div><h2>Good to know.</h2></div>
+    <div class="faq reveal">
+      <details><summary>Is Wattville free?</summary><div>Yes. Wattville is free to play. It shows ads, and you can remove them with a one-time "No Ads" purchase in the Shop. Other in-app purchases (energy packs) are optional.</div></details>
+      <details><summary>Do I need an internet connection?</summary><div>No. All 120 levels play offline. Ads and purchases need a connection, the puzzles don't.</div></details>
+      <details><summary>I got a new phone. How do I get No Ads back?</summary><div>Install Wattville with the same Google account, open <b>Settings → Restore purchases</b>, and No Ads comes back. Energy packs are used up when you buy them, so they can't be restored.</div></details>
+      <details><summary>Where is my progress saved?</summary><div>On your device only. There is no account or login. Uninstalling the game deletes your progress.</div></details>
+      <details><summary>Who is Wattville for?</summary><div>It's made for players aged 13 and up who enjoy relaxing logic puzzles. On first launch, the game asks for a birth year; younger players get child-safe, non-personalised ads only.</div></details>
+      <details><summary>How do I change my ad choices?</summary><div>Open <b>Settings → Privacy &amp; ad choices</b> in the game. You can also reset your advertising ID in your Android settings. Read the <a href="privacy/">Wattville privacy policy</a> for details.</div></details>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap"><div class="band reveal"><h2>Need help with Wattville?</h2><p>Purchases, ads, privacy or a level that just won't light up: we're happy to help.</p><div class="cta-row"><a class="btn" href="../../support/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg> Get support</a><a class="btn ghost" href="privacy/">Privacy policy</a></div></div></div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="../../"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="pbf0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4DE8FF"/><stop offset="1" stop-color="#2B6CFF"/></linearGradient><linearGradient id="pbf1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6FB5"/><stop offset="1" stop-color="#B44DFF"/></linearGradient><linearGradient id="pbf2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD54A"/><stop offset="1" stop-color="#FF8A3D"/></linearGradient></defs><g style="mix-blend-mode:screen"><ellipse cx="32" cy="15.5" rx="8.6" ry="13.5" fill="url(#pbf0)" opacity=".92" transform="rotate(0 32 32)"/><ellipse cx="32" cy="15.5" rx="8.6" ry="13.5" fill="url(#pbf1)" opacity=".92" transform="rotate(72 32 32)"/><ellipse cx="32" cy="15.5" rx="8.6" ry="13.5" fill="url(#pbf2)" opacity=".92" transform="rotate(144 32 32)"/><ellipse cx="32" cy="15.5" rx="8.6" ry="13.5" fill="url(#pbf0)" opacity=".92" transform="rotate(216 32 32)"/><ellipse cx="32" cy="15.5" rx="8.6" ry="13.5" fill="url(#pbf1)" opacity=".92" transform="rotate(288 32 32)"/></g><circle cx="32" cy="32" r="11.5" fill="#0A1026" stroke="#FFD54A" stroke-width="2.5"/><path d="M29 26.5v11l9-5.5z" fill="#FFD54A"/></svg><span>Playbloom<small>Games</small></span></a>
+        <p>Small games that glow. Calm, clever games for phones, made by a small independent studio.</p>
+      </div>
+      <div><h4>Games</h4><ul><li><a href="../../games/wattville/">Wattville</a></li></ul></div>
+      <div><h4>Studio</h4><ul><li><a href="../../#studio">About us</a></li><li><a href="../../support/">Support</a></li><li><a class="" href="mailto:playgamestudiowv@gmail.com">playgamestudiowv@gmail.com</a></li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="../../privacy/">Privacy</a></li><li><a href="../../games/wattville/privacy/">Wattville privacy policy</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span>© <span data-year>2026</span> Playbloom Games. All rights reserved.</span><span>Made with tiny bulbs of light <span class="heart">✦</span></span></div>
+  </div>
+</footer>
+<script src="../../assets/main.js" defer></script>
+</body>
+</html>
